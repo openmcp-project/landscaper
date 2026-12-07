@@ -138,7 +138,7 @@ API_REF_GEN_VERSION ?= v0.3.0
 # renovate: datasource=github-releases depName=jqlang/jq
 JQ_VERSION ?= v1.7.1
 # renovate: datasource=github-releases depName=open-component-model/open-component-model
-OCM_VERSION ?= v0.25.0
+OCM_VERSION ?= v0.26.0
 OCM_OS ?= $(shell uname -s | tr '[:upper:]' '[:lower:]')
 OCM_ARCH ?= $(shell uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')
 # renovate: datasource=github-releases depName=golang/mock
