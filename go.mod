@@ -17,7 +17,7 @@ require (
 	github.com/mandelsoft/goutils v0.0.0-20261109200918-14352904eba4
 	github.com/mandelsoft/spiff v1.7.0-beta-9
 	github.com/mandelsoft/vfs v0.4.5-0.20250514111339-d7b067920e91
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	github.com/opencontainers/go-digest v1.0.0
 	github.com/openmcp-project/landscaper/apis v1.4.6
